@@ -1,0 +1,40 @@
+Mi az Osztály?
+-Az Osztály az egy sablon, ami egy objektum tulajdonságait és függvényet tartalmazza, amivel a létrehozott példány is rendelkezni fog
+Mi a példányosítás?
+-A példányosítás az amikor az osztály alapján létrehozunk egy példányt, egy objektumot ami rendelkezni fog az osztály tulajdonságaival, függvényeivel
+Mi a kapcsolat az osztály és a példány között?
+-Az osztály az egy sablon, amiből csinálunk konkrét példányokat, amik tartalmazni fogják az osztály tulajdonságait, függvényeit, és egy osztály alapján több objektumot is tudunk létrehozni
+Mi a higher order function?
+-A higher order function az egy olyan függvény aminek a paraméterébe egy másik függvény van, vagy olyan függvény ami egy másik függvénnyel tér vissza
+Mit nevezünk callbacknek?
+-A callback az egy olyan függvény amit egy másik függvény paraméterébe adunk meg, amit az a függvény majd meghív
+Mit ír ki az alábbi program?
+-undefined
+-121
+Hogyan módosítaná a programot, hogy short hand property alkalmazásával a visszatérési objektum 
+result tulajdonsága tartalmazza kiszámított eredményt?
+-const foo = (a,b,callback) =>{
+    const c = 1;
+    const result = callback(a,b)+1;
+    return {result} //itt kitörlöm az er:-t
+}
+Hogyan tudná destructing alkalmazásával létrehozni azt a változót, ami foo függvény visszatérési 
+értékének result tulajdonságát tartalmazza?
+-{result} = foo(a,b,(a,b)=>  {return a+b})
+Javítsa a programot, hogy abban az esetben ha a és b paraméter nagyobb 10-nél, akkor az 
+eredmény objektum result tulajdonsága 0 értéket vegyen fel.
+és
+Ha a két szám 0 és 10 között van, akkor az eredmény objektum result tulajdonsága a két szám 
+összegét tartalmazza!
+-const foo = (a,b, callback) => {
+ const c = 1;
+ if(a>10 && b>10){
+    const result = 0
+    return {result }
+ }
+ if(a>=0&& a<=10 && b>=0&& b<=10){
+    const result = callback(a,b)+1;
+    return { result }
+ }
+}
+
